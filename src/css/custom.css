@@ -1,0 +1,39 @@
+/* Minimal styling untuk situs internal Gladiatos Docs.
+   Default Docusaurus theme cukup rapi; cuma menyesuaikan beberapa hal kecil. */
+
+:root {
+  --ifm-color-primary: #2b6cb0;
+  --ifm-color-primary-dark: #265f9e;
+  --ifm-color-primary-darker: #245a96;
+  --ifm-color-primary-darkest: #1d4a7c;
+  --ifm-color-primary-light: #4a82c0;
+  --ifm-color-primary-lighter: #5a8cc6;
+  --ifm-color-primary-lightest: #82a7d2;
+  --ifm-code-font-size: 92%;
+  --docusaurus-highlighted-code-line-bg: rgba(0, 0, 0, 0.1);
+}
+
+[data-theme='dark'] {
+  --ifm-color-primary: #7ab0e8;
+  --ifm-color-primary-dark: #5e9ee2;
+  --ifm-color-primary-darker: #4f95df;
+  --ifm-color-primary-darkest: #2576cf;
+  --ifm-color-primary-light: #96c2ee;
+  --ifm-color-primary-lighter: #a5cbf1;
+  --ifm-color-primary-lightest: #d2e4f8;
+  --docusaurus-highlighted-code-line-bg: rgba(0, 0, 0, 0.3);
+}
+
+/* Kotak <details> kunci jawaban — kontras tinggi supaya jelas "ini gerbang, bukan jalur utama". */
+.markdown details {
+  border: 1px solid var(--ifm-color-emphasis-300);
+  border-left: 4px solid var(--ifm-color-warning);
+  border-radius: 4px;
+  padding: 0.75rem 1rem;
+  margin: 1rem 0;
+  background: var(--ifm-color-emphasis-100);
+}
+.markdown details > summary {
+  cursor: pointer;
+  font-weight: 600;
+}
